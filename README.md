@@ -64,6 +64,6 @@ medical-chatbot-api/
 - Una API Key válida de OpenAI.
 
 Verificar versiones:
-
 nodo -v
 npm -v
+
